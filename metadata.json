@@ -1,0 +1,6 @@
+{
+  "name": "DevRoom OS",
+  "description": "Giả lập phòng lập trình viên góc nhìn thứ nhất và hệ điều hành PC Windows trực quan với quản lý tệp, IDE, trình duyệt internet giả lập, terminal và kho ứng dụng.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
